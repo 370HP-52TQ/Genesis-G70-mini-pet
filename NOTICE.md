@@ -1,12 +1,12 @@
 # 라이선스와 제3자 권리
 
-Required Notice: Genesis G70 mini-pet by leap97 — https://github.com/leap97/Genesis-G70-mini-pet
+Required Notice: Genesis G70 mini-pet by 370HP-52TQ — https://github.com/370HP-52TQ/Genesis-G70-mini-pet
 
 Required Notice: Unofficial fan project. Not affiliated with or endorsed by Genesis or Hyundai Motor Company. Third-party trademarks, logos, and designs are not licensed by this project.
 
 ## 이용 범위
 
-제공자(licensor)는 `leap97`입니다. 별도 표시가 없는 코드·실행 파일·문서·이미지 자산은 제공자가 보유하거나 허락할 수 있는 권리에 한하여 [PolyForm Noncommercial 1.0.0](LICENSE)으로 제공합니다. 라이선스가 정한 비상업적 사용·수정·재배포를 허용하며, 상업적 이용권은 부여하지 않습니다. 재배포 시 라이선스 원문 또는 공식 URL과 위 `Required Notice:` 두 줄을 함께 전달해야 합니다.
+제공자(licensor)는 `370HP-52TQ`입니다. 별도 표시가 없는 코드·실행 파일·문서·이미지 자산은 제공자가 보유하거나 허락할 수 있는 권리에 한하여 [PolyForm Noncommercial 1.0.0](LICENSE)으로 제공합니다. 라이선스가 정한 비상업적 사용·수정·재배포를 허용하며, 상업적 이용권은 부여하지 않습니다. 재배포 시 라이선스 원문 또는 공식 URL과 위 `Required Notice:` 두 줄을 함께 전달해야 합니다.
 
 이 문서는 적용 범위를 설명합니다. 구체적인 허용 범위와 조건은 수정하지 않은 [라이선스 원문](LICENSE)을 따릅니다. 상업적 이용을 제한하는 소스 공개 프로젝트로, 일반적인 오픈소스 라이선스가 아닙니다.
 

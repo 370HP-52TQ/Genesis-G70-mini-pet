@@ -4,7 +4,7 @@
 
 현재 공개된 미니펫은 제작자가 자신의 실제 차량을 바탕으로 디자인했습니다. 기능이나 디자인을 직접 수정하려면 [수정 가이드](source/수정조건.txt)를 참고하세요.
 
-**[Windows 실행용 ZIP 다운로드](https://github.com/leap97/Genesis-G70-mini-pet/releases/latest/download/Genesis-G70-mini-pet-Windows.zip)** · [릴리즈 안내](https://github.com/leap97/Genesis-G70-mini-pet/releases/latest)
+**[Windows 실행용 ZIP 다운로드](https://github.com/370HP-52TQ/Genesis-G70-mini-pet/releases/latest/download/Genesis-G70-mini-pet-Windows.zip)** · [릴리즈 안내](https://github.com/370HP-52TQ/Genesis-G70-mini-pet/releases/latest)
 
 압축을 풀고 `G70.exe`를 실행하면 됩니다. 실행 파일과 수정 가능한 소스가 함께 들어 있습니다. 비상업적 이용만 허용하는 비공식 팬 프로젝트이며, 자세한 범위는 [라이선스](LICENSE)와 [권리 고지](NOTICE.md)를 확인하세요.
 
@@ -14,10 +14,10 @@
 
 현재 배포본은 불투명도 설정이 추가된 v1.0.1입니다. 2026-11-12 15:42:04 KST의 VirusTotal 검사에서 **공개 ZIP이 68개 엔진 중 5개에서 탐지**되었습니다. 검사 보고서와 최종 공개 ZIP의 SHA-256을 대조해 같은 파일임을 확인했습니다.
 
-- [공개 ZIP 다운로드](https://github.com/leap97/Genesis-G70-mini-pet/releases/download/v1.0.1/Genesis-G70-mini-pet-Windows.zip)
+- [공개 ZIP 다운로드](https://github.com/370HP-52TQ/Genesis-G70-mini-pet/releases/download/v1.0.1/Genesis-G70-mini-pet-Windows.zip)
 - 검사 대상: ZIP 전체
 - [이 공개 ZIP의 VirusTotal 보고서](https://www.virustotal.com/gui/file/f339fb1fa4010e19203be10776a7266d5c654b6c8e46dd5664c3e5e59e42573e?nocache=1)
-- [파일 해시 목록](https://github.com/leap97/Genesis-G70-mini-pet/releases/download/v1.0.1/SHA256SUMS.txt)
+- [파일 해시 목록](https://github.com/370HP-52TQ/Genesis-G70-mini-pet/releases/download/v1.0.1/SHA256SUMS.txt)
 
 공개 ZIP의 SHA-256:
 
@@ -51,7 +51,7 @@ EXE에는 전자서명이 적용되어 있지 않습니다. 전역 키보드 훅
 
 이 기록은 위 ZIP 해시와 검사 시점에 한정됩니다. 최종 ZIP은 같은 해시로 고정하고, 이후 검사 결과 고지는 이 GitHub README와 릴리즈 안내에서만 갱신합니다. ZIP 안 README의 보안 안내에는 이 페이지로 연결되는 링크만 넣습니다.
 
-[이전 버전 v1.0.0의 검사 기록](https://github.com/leap97/Genesis-G70-mini-pet/releases/tag/v1.0.0)은 해당 릴리즈 안내에서 확인할 수 있습니다.
+[이전 버전 v1.0.0의 검사 기록](https://github.com/370HP-52TQ/Genesis-G70-mini-pet/releases/tag/v1.0.0)은 해당 릴리즈 안내에서 확인할 수 있습니다.
 
 ## 미리보기
 
